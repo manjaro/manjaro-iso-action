@@ -108,6 +108,7 @@ runs:
           cmake \
           libarchive-dev \
           pkg-config \
+          curl \
           libcurl4-openssl-dev \
           libgpgme-dev \
           libssl-dev \
